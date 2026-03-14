@@ -1,12 +1,6 @@
-# FAVI — Paper Results
+# FAVI - Research Results
 
-Results reported in:
-**"Revisiting Weight Initialization for Transfer Learning on Tabular Data:
-The Feature-Adaptive Variance Initialization (FAVI) Approach"**
-
----
-
-## Table 3 — Main Benchmark (Section 4.2)
+## Table 3 - Main Benchmark
 
 72 binary classification datasets from the OpenML CC-18 suite.
 3 random seeds. Fine-tuning mode: `last_k` (last backbone layer + head).
@@ -29,7 +23,7 @@ Backbone: TabuLa-8B frozen encoder → 3-layer MLP head.
 
 ---
 
-## Table 4 — Fine-Tuning Depth Ablation (Section 4.3)
+## Table 4 - Fine-Tuning Depth Ablation
 
 Accuracy of FAVI vs best baseline (He) across fine-tuning depths.
 
@@ -45,7 +39,7 @@ confirming that the benefit is robust to how many layers are unfrozen.
 
 ---
 
-## Table 5 — Optimizer Ablation (Section 4.3)
+## Table 5 - Optimizer Ablation
 
 Accuracy of FAVI vs best baseline across optimizers (last_k mode).
 
@@ -60,7 +54,7 @@ FAVI's convergence advantage holds across all tested optimizers.
 
 ---
 
-## Figure 2 — Variance Stability (Section 4.2.1)
+## Figure 2 - Variance Stability
 
 Activation variance at each backbone layer, measured at initialisation (before training).
 
@@ -78,7 +72,7 @@ by adapting weight variance to the empirical second moment of the input.
 
 ---
 
-## Figure 3 — Gradient Flow Consistency (Section 4.2.2)
+## Figure 3 - Gradient Flow Consistency
 
 Gradient norm coefficient of variation (CV = std/mean) across layers,
 measured at initialisation before any training step.
@@ -97,7 +91,7 @@ consistent with the paper's claim (Section 4.2.2).
 
 ---
 
-## Figure 4 — Critical Difference Diagram (Section 4.3)
+## Figure 4 - Critical Difference Diagram
 
 Nemenyi post-hoc test, α = 0.05, k = 6 methods, N = 72 datasets.
 
